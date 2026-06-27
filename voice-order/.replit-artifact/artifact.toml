@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "Application de commande vocale"
+version = "1.0.0"
+id = "artifacts/voice-order"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 19239
+
+[services.development]
+run = "pnpm --filter @workspace/voice-order run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/voice-order", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/voice-order", "run", "serve" ]
+
+[services.env]
+PORT = "19239"
+BASE_PATH = "/"

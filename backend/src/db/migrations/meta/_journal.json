@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1782071494809,
+      "tag": "0000_brainy_ulik",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1782532407741,
+      "tag": "0001_secret_praxagora",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1782532676978,
+      "tag": "0002_minor_hellcat",
+      "breakpoints": true
+    }
+  ]
+}

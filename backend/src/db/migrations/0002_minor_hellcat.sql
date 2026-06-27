@@ -1,0 +1,1 @@
+ALTER TABLE "customers" ALTER COLUMN "user_id" SET DEFAULT 'a09efeb6-3f97-49e1-bf78-72bafc137256';
